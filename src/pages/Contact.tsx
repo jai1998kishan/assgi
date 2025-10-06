@@ -1,4 +1,6 @@
-import { useState, useEffect, ChangeEvent, FormEvent } from "react";
+import { useState, useEffect } from "react";
+import type { ChangeEvent, FormEvent } from "react";
+
 import { Link } from "react-router-dom";
 
 export default function Contact() {
